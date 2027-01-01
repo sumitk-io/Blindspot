@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-ink">Blindspot</p>
               <p className="mt-1 max-w-md text-sm text-muted">
-                An information-gap auditor. Built for the SHINCHAN Online Hackathon 2026.
+                An information-gap auditor. Built for the OpenVerse &apos;26 Hackathon.
               </p>
             </div>
             <p className="max-w-md text-xs leading-relaxed text-muted">

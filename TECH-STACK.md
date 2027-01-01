@@ -1,6 +1,6 @@
 # Blindspot — Tech Stack and Why It Fits the Problem
 
-**Problem statement:** *Digital Dark Spot — AI-Assisted Information Gap Detection Platform.*
+**Problem statement:** *AI-assisted information-gap detection across multiple sources.*
 **Product:** an auditor that takes a question plus a handful of sources and reports what those sources **do not** tell you — with every claim tied to a quote that can be located in the page text.
 
 This document explains the stack choice by choice, in terms of what the problem demands. It is written to be pasted into a submission form or read by a judge, not as a setup guide. Setup lives in `README.md`.
@@ -18,7 +18,7 @@ This document explains the stack choice by choice, in terms of what the problem 
 | C3 | **Be auditable by a human** | "The AI says the deadline is missing" is not acceptable. The user must be able to see the exact quote, the page it came from, and when it was read. |
 | C4 | **Survive the open web** | Pages block bots, time out, redirect, need JavaScript, or serve PDFs. Partial failure is the normal case, and a partial failure must degrade the answer rather than crash the run. |
 | C5 | **Be explainable and deterministic where it counts** | Coverage, conflicts and rankings must be reproducible and arguable. A second model call that "judges" the first is not reproducibility. |
-| C6 | **Be cheap and fast enough to demo live** | A hackathon run must finish in seconds and must still work when the quota is exhausted or the network is hostile. |
+| C6 | **Be cheap and fast enough to demo live** | A live demo run must finish in seconds and must still work when the quota is exhausted or the network is hostile. |
 
 ---
 

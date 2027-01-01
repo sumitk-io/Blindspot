@@ -38,7 +38,7 @@ export default function SiteHeader() {
 
         <div className="flex items-center gap-3 sm:gap-4">
           <a
-            href="https://github.com"
+            href="https://github.com/sumitk-io/Blindspot"
             target="_blank"
             rel="noreferrer"
             className="flex items-center gap-2 text-sm font-medium text-ink transition hover:text-brand"
